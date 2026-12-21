@@ -32,7 +32,7 @@ services:
     restart: unless-stopped
 
   pyload:
-    image: linuxserver/pyload-ng:develop-version-c571fb3a
+    image: linuxserver/pyload-ng:develop-version-daaeaeb8
     container_name: pyload
     labels:
       backup.enable: true
